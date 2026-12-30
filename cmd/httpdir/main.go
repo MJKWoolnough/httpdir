@@ -1,4 +1,4 @@
-package main // import "vimagination.zapto.org/httpdir/cmd/httpdir"
+package main
 
 import (
 	"compress/flate"
